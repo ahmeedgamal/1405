@@ -1,6 +1,6 @@
 CACHE MANIFEST
 # v5
-# Generated on 2026-12-28
+# Generated on 2026-12-31
 
 CACHE:
 ../../../
@@ -50,6 +50,7 @@ CACHE:
 ../../../includes/js/languages/vi-vn.js
 ../../../includes/js/languages/idn.js
 ../../../includes/js/languages/ja.js
+../../../includes/js/languages/fr.js
 ../../../includes/js/languages/pl.js
 ../../../includes/js/languages/sk.js
 ../../../includes/js/deliverPayload.js
@@ -65,7 +66,6 @@ CACHE:
 ../../../includes/payloads/Bins/ps4-ftp.bin
 ../../../includes/payloads/Bins/ps4-history-blocker.bin
 ../../../includes/payloads/Bins/ps4-kernel-dumper.bin
-../../../includes/payloads/Bins/ps4-permanent-uart.bin
 ../../../includes/payloads/Bins/ps4-restore.bin
 ../../../includes/payloads/Bins/db-rebuilder-v0.2.bin
 ../../../includes/payloads/Bins/ps4-websrv.bin
